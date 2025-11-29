@@ -1,0 +1,102 @@
+project link https://studio.firebase.google.com/studio-3043306837
+project description:✅ PROMPT STARTS BELOW
+"Build a fully functional mobile application called SafeRoute Guardian, designed for Women, Children, and Night Workers to identify the safest routes for travel, especially during night or in unsafe areas. The app should run on Android and iOS using Flutter or React Native.
+🔥 Core Purpose of the App
+To help users travel safely by providing real-time safety scores for different routes based on:
+Street lighting
+Crowd density
+Past incident data
+Police station proximity
+User-reported danger zones
+Time of day
+Weather conditions
+📍 Main Features to Implement
+1️⃣ Safe Route Finder (Main Feature)
+User enters source and destination.
+App calculates multiple routes using Google Maps API.
+Each route gets a Safety Score (0–100) based on:
+Street lights data
+Live crowd density
+Crime records in that area
+Time (night/evening/day)
+Active police patrol routes
+Weather alerts (rain / storms)
+Show safest route with Green color, medium with Yellow, unsafe with Red.
+2️⃣ Danger Zone Detection
+Map should show:
+Red zones → unsafe
+Yellow zones → medium risk
+Green zones → safe
+Users can report unsafe locations (harassment, dark area, stray dogs, suspicious person, etc.).
+Admin can verify reports.
+3️⃣ Real-Time Alert System
+Notify users when:
+They enter an unsafe area
+Crime is reported nearby
+Weather makes area risky
+Alerts must use Push Notifications.
+4️⃣ SOS Emergency Button
+One tap sends:
+Live location
+Route in progress
+Danger zone entry alert
+To:
+Trusted contacts
+Emergency helplines
+Also include:
+Shake-to-activate SOS
+Panic siren sound
+5️⃣ Live Crowd Density Tracking
+Use Google Maps Popular Times (if available)
+Or approximate using:
+Location of nearby users
+Footfall estimation APIs
+Helps users choose crowded (safer) paths at night.
+6️⃣ Street Light Detection Module
+Map layer that shows:
+Bright areas
+Dim-lit areas
+Dark areas
+Safety score depends on this.
+7️⃣ User Authentication
+Simple phone OTP login
+Add emergency contacts
+8️⃣ Admin Dashboard (Web)
+Manage danger zones
+Approve user reports
+Add police stations
+Upload street light maps
+View usage analytics
+🧭 User Interface Requirements
+Home Screen
+Search bar: “Where do you want to go?”
+Toggle: Night Mode / Safe Route Mode
+Map showing Safe, Medium, Unsafe zones
+Route Result Screen
+3–4 route options
+Safety Score badges
+Estimated safety rating: Safe / Moderate / Unsafe
+Time & distance
+Emergency Screen
+Big SOS button
+Shake to activate on/off
+Emergency contacts list
+Loud alarm button
+🧠 Backend Requirements
+Firebase or Node.js + MongoDB
+Store:
+User reports
+Danger zones
+Admin updates
+User profiles
+Emergency contacts
+🌐 APIs Required
+Google Maps Directions API (route generation)
+Google Places API (crowd density, landmarks)
+Firebase Cloud Messaging (alerts)
+GPS & Sensors API (shake detection)
+Street light dataset API (if unavailable, simulate sample JSON)
+🔒 Security Requirements
+Encrypt location data
+Secure SOS communication
+Protect user identity in public reports
